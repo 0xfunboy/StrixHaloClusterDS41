@@ -1,0 +1,16 @@
+{
+  "schema": "ds41-k2-daily-prefill-hotfix-v1",
+  "status": "V2_INTEGRATION_FRESH_APPLY_PASS",
+  "epoch_observed": "1789467122418922391",
+  "smoke_none": "PASS",
+  "final": "323",
+  "reasoning_chars": 0,
+  "prompt_counters": "PASS",
+  "prefill_engine_metric_before_hotfix": "MISSING",
+  "collector_keepalive_fix": "PASS",
+  "runtime_fix": "single end-event synchronize once per request after sampling/bookkeeping, only when query false",
+  "per_token_sync": false,
+  "overlay_sha256": "27f2473dd9b2ce7afe6b591ab41239d7b04fd4383b6bbc058dedd77922e14e5b",
+  "active_runner": "vllm/v1/worker/gpu/model_runner.py",
+  "root_cause": "legacy runner was instrumented while V2 runner is active"
+}
